@@ -1,0 +1,40 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  background:
+    radial-gradient(45rem 45rem at 10% 10%, rgba(139, 92, 246, 0.2), transparent 50%),
+    radial-gradient(45rem 45rem at 90% 20%, rgba(59, 130, 246, 0.2), transparent 50%),
+    #020617;
+}
+
+a {
+  text-decoration: none;
+}
+
+.fade-up {
+  opacity: 0;
+  transform: translateY(16px);
+  animation: fadeUp 700ms ease-out forwards;
+}
+
+.fade-up.delay-150 {
+  animation-delay: 150ms;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
